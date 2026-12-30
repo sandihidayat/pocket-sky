@@ -49,3 +49,8 @@ Package `app.pocketsky`, minSdk 26, targetSdk 34.
 Binary assets (`assets/villages.bin` and the launcher icon PNGs) are
 not in this repository; take them from the source archive attached to
 the latest release, or rebuild `villages.bin` from the dataset above.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Forecast data is BMKG's and the village
+dataset keeps its own terms; the license covers this app's code.
