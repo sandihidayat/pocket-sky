@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Changelog
+     0.7.0: Today widget label no longer says 4x1.
+-->
+<resources>
+    <string name="app_name">Pocket Sky</string>
+    <string name="widget_today_label">Pocket Sky — Today</string>
+    <string name="widget_3day_label">Pocket Sky — 3 days</string>
+    <string name="widget_today_compact_label">Pocket Sky — Today</string>
+    <string name="widget_today_desc">Today\'s BMKG forecast. Tap the widget to update.</string>
+    <string name="widget_today_compact_desc">Today\'s BMKG forecast in one row. Tap the widget to update.</string>
+    <string name="widget_3day_desc">3-day BMKG forecast. Tap the widget to update.</string>
+</resources>

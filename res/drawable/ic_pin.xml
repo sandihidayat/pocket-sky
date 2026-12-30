@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Changelog
+     0.7.0: new location pin.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="13dp" android:height="15dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#8EC5FF" android:pathData="M12,2C8.1,2 5,5.1 5,9c0,5.2 7,13 7,13s7,-7.8 7,-13c0,-3.9 -3.1,-7 -7,-7zM12,11.5a2.5,2.5 0,1 1,0 -5a2.5,2.5 0,1 1,0 5z"/>
+</vector>

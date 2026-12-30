@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Changelog
+     0.8.0: 4x1.
+     0.7.0: legacy 4x2 Today: hidden from picker, placed copies use the new Today design.
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_today_desc"
+    android:initialLayout="@layout/widget_today_compact"
+    android:minWidth="250dp"
+    android:minHeight="60dp"
+    android:minResizeWidth="180dp"
+    android:minResizeHeight="50dp"
+    android:maxResizeHeight="130dp"
+    android:previewLayout="@layout/widget_today_compact"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellWidth="4"
+    android:targetCellHeight="1"
+    android:widgetFeatures="hide_from_picker"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Changelog
+     0.8.0: icon height flexes to fit 4x1.
+     0.7.0: larger temperature and icon.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/slotRoot"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:gravity="center"
+    android:orientation="vertical">
+    <TextView
+        android:id="@+id/sTemp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:text="--°"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+    <ImageView
+        android:id="@+id/sIcon"
+        android:layout_width="26dp"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:src="@drawable/ic_wx_cloud" />
+    <TextView
+        android:id="@+id/sTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:text="3 pm"
+        android:textColor="#A9BCD8"
+        android:textSize="12sp" />
+</LinearLayout>

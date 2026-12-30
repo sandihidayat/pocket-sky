@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Changelog
+     0.7.0: new timestamp icon.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="11dp" android:height="11dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#A9BCD8" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M12,3a9,9 0,1 1,0 18a9,9 0,1 1,0 -18"/>
+    <path android:strokeColor="#A9BCD8" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M12,7.5 L12,12 L15.5,14"/>
+</vector>
